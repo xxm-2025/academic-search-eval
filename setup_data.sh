@@ -14,7 +14,7 @@ set -euo pipefail
 
 # ========== 配置 ==========
 # 修改为你的 GitHub 仓库和 Release tag
-REPO="YOUR_GITHUB_ORG/academic-search-eval"
+REPO="xxm-2025/academic-search-eval"
 RELEASE_TAG="v0.1-data"
 
 DATA_DIR="$(cd "$(dirname "$0")" && pwd)/data"
